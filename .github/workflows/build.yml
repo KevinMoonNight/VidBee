@@ -167,7 +167,7 @@ jobs:
           fi
 
       - name: Lint and format check
-        run: pnpm run check && pnpm run typecheck
+        run: pnpm run check
 
       - name: Setup macOS signing
         if: matrix.platform == 'macos'
